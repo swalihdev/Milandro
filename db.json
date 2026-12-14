@@ -1,0 +1,342 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Midnight Oud",
+      "category": "Men",
+      "price": 1499,
+      "image": "/images/products/midnight-oud.png",
+      "description": "A warm oud fragrance with rich woody notes.",
+      "size": "100ml",
+      "rating": 4.5,
+      "stock": 3
+    },
+    {
+      "id": "2",
+      "name": "Royal Noir",
+      "category": "Men",
+      "price": 1999,
+      "image": "/images/products/royal-noir.png",
+      "description": "A bold fragrance with smooth spice and amber notes.",
+      "size": "100ml",
+      "rating": 4.7,
+      "stock": 3
+    },
+    {
+      "id": "3",
+      "name": "Ocean Mist",
+      "category": "Men",
+      "price": 999,
+      "image": "/images/products/ocean-mist.png",
+      "description": "A fresh fragrance with light citrus and ocean notes.",
+      "size": "100ml",
+      "rating": 4.3,
+      "stock": 2
+    },
+    {
+      "id": "4",
+      "name": "Dark Desire",
+      "category": "Men",
+      "price": 1299,
+      "image": "/images/products/dark-desire.png",
+      "description": "A deep fragrance with warm musk and woody notes.",
+      "size": "100ml",
+      "rating": 4.4,
+      "stock": 7
+    },
+    {
+      "id": "5",
+      "name": "Velvet Rose",
+      "category": "Women",
+      "price": 1499,
+      "image": "/images/products/velvet-rose.png",
+      "description": "An elegant fragrance with rich rose and soft floral notes.",
+      "size": "100ml",
+      "rating": 4.6,
+      "stock": 10
+    },
+    {
+      "id": "6",
+      "name": "Pink Aura",
+      "category": "Women",
+      "price": 1299,
+      "image": "/images/products/pink-aura.png",
+      "description": "A light fragrance with sweet fruit and delicate floral notes.",
+      "size": "100ml",
+      "rating": 4.4,
+      "stock": 11
+    },
+    {
+      "id": "7",
+      "name": "Bloom Essence",
+      "category": "Women",
+      "price": 1699,
+      "image": "/images/products/bloom-essence.png",
+      "description": "A fresh fragrance with jasmine and soft floral notes.",
+      "size": "100ml",
+      "rating": 4.7,
+      "stock": 8
+    },
+    {
+      "id": "8",
+      "name": "Golden Muse",
+      "category": "Women",
+      "price": 1899,
+      "image": "/images/products/golden-muse.png",
+      "description": "A warm fragrance with smooth vanilla and golden amber notes.",
+      "size": "100ml",
+      "rating": 4.8,
+      "stock": 8
+    },
+    {
+      "id": "9",
+      "name": "Imperial Oud",
+      "category": "Luxury",
+      "price": 3999,
+      "image": "/images/products/imperial-oud.png",
+      "description": "A rich fragrance with deep oud and warm spice notes.",
+      "size": "100ml",
+      "rating": 4.8,
+      "stock": 6
+    },
+    {
+      "id": "10",
+      "name": "Eternal Gold",
+      "category": "Luxury",
+      "price": 4499,
+      "image": "/images/products/eternal-gold.png",
+      "description": "A smooth fragrance with golden amber and soft vanilla notes.",
+      "size": "100ml",
+      "rating": 4.9,
+      "stock": 5
+    },
+    {
+      "id": "11",
+      "name": "Royal Amber",
+      "category": "Luxury",
+      "price": 3499,
+      "image": "/images/products/royal-amber.png",
+      "description": "A warm fragrance with rich amber and woody notes.",
+      "size": "100ml",
+      "rating": 4.7,
+      "stock": 10
+    },
+    {
+      "id": "12",
+      "name": "Black Diamond",
+      "category": "Luxury",
+      "price": 4999,
+      "image": "/images/products/black-diamond.png",
+      "description": "A bold fragrance with dark musk and smoky wood notes.",
+      "size": "100ml",
+      "rating": 4.9,
+      "stock": 5
+    }
+  ],
+  "users": [
+    {
+      "name": "demo",
+      "email": "demo@gmail.com",
+      "password": "123dev",
+      "id": "h80uHe69tvE"
+    }
+  ],
+  "orders": [
+    {
+      "userId": "h80uHe69tvE",
+      "name": "swaliih",
+      "phone": "9048204061",
+      "address": "mkaraparampa,vadakkangara",
+      "city": "perinthalmanna",
+      "state": "malapuram",
+      "pincode": "123456",
+      "products": [
+        {
+          "id": "2",
+          "name": "Royal Noir",
+          "category": "Men",
+          "price": 1999,
+          "image": "/images/products/royal-noir.png",
+          "description": "A bold fragrance with smooth spice and amber notes.",
+          "size": "100ml",
+          "rating": 4.7,
+          "stock": 4,
+          "quantity": 2
+        }
+      ],
+      "totalPrice": 3998,
+      "paymentMethod": "Cash on Delivery",
+      "status": "Pending",
+      "date": "2026-12-12T11:27:20.059Z",
+      "id": "00F-ZCskdvA"
+    },
+    {
+      "userId": "h80uHe69tvE",
+      "name": "kukku",
+      "phone": "1234567890",
+      "address": "makaraparamapa,mankada road",
+      "city": "perinthalmanna",
+      "state": "malpuram",
+      "pincode": "666666",
+      "products": [
+        {
+          "id": "10",
+          "name": "Eternal Gold",
+          "category": "Luxury",
+          "price": 4499,
+          "image": "/images/products/eternal-gold.png",
+          "description": "A smooth fragrance with golden amber and soft vanilla notes.",
+          "size": "100ml",
+          "rating": 4.9,
+          "stock": 8,
+          "quantity": 2
+        },
+        {
+          "id": "2",
+          "name": "Royal Noir",
+          "category": "Men",
+          "price": 1999,
+          "image": "/images/products/royal-noir.png",
+          "description": "A bold fragrance with smooth spice and amber notes.",
+          "size": "100ml",
+          "rating": 4.7,
+          "stock": 5,
+          "quantity": 1
+        }
+      ],
+      "subtotal": 10997,
+      "discount": 1649.55,
+      "discountPercent": 15,
+      "totalPrice": 9347.45,
+      "paymentMethod": "Cash on Delivery",
+      "status": "Pending",
+      "date": "2026-12-13T10:18:15.697Z",
+      "id": "c3ih4uG1GaM"
+    },
+    {
+      "userId": "h80uHe69tvE",
+      "name": "customer",
+      "phone": "1234567890",
+      "address": "dsgfkjesgfkjefr",
+      "city": "perinthalmanna",
+      "state": "malapuram",
+      "pincode": "676461",
+      "products": [
+        {
+          "id": "3",
+          "name": "Ocean Mist",
+          "category": "Men",
+          "price": 999,
+          "image": "/images/products/ocean-mist.png",
+          "description": "A fresh fragrance with light citrus and ocean notes.",
+          "size": "100ml",
+          "rating": 4.3,
+          "stock": 3,
+          "quantity": 1
+        },
+        {
+          "id": "6",
+          "name": "Pink Aura",
+          "category": "Women",
+          "price": 1299,
+          "image": "/images/products/pink-aura.png",
+          "description": "A light fragrance with sweet fruit and delicate floral notes.",
+          "size": "100ml",
+          "rating": 4.4,
+          "stock": 12,
+          "quantity": 1
+        },
+        {
+          "id": "10",
+          "name": "Eternal Gold",
+          "category": "Luxury",
+          "price": 4499,
+          "image": "/images/products/eternal-gold.png",
+          "description": "A smooth fragrance with golden amber and soft vanilla notes.",
+          "size": "100ml",
+          "rating": 4.9,
+          "stock": 6,
+          "quantity": 1
+        }
+      ],
+      "subtotal": 6797,
+      "discount": 1019.55,
+      "discountPercent": 15,
+      "totalPrice": 5777.45,
+      "paymentMethod": "Mock Online Payment",
+      "status": "Pending",
+      "date": "2026-12-13T11:31:43.519Z",
+      "paymentStatus": "Paid",
+      "id": "eobPE1fHpdQ"
+    },
+    {
+      "userId": "h80uHe69tvE",
+      "name": "swalih",
+      "phone": "9048204061",
+      "address": "mkaraparmapa (po) mankada road",
+      "city": "perinthalmanna",
+      "state": "malapuram",
+      "pincode": "666666",
+      "products": [
+        {
+          "id": "7",
+          "name": "Bloom Essence",
+          "category": "Women",
+          "price": 1699,
+          "image": "/images/products/bloom-essence.png",
+          "description": "A fresh fragrance with jasmine and soft floral notes.",
+          "size": "100ml",
+          "rating": 4.7,
+          "stock": 8,
+          "quantity": 1
+        },
+        {
+          "id": "8",
+          "name": "Golden Muse",
+          "category": "Women",
+          "price": 1899,
+          "image": "/images/products/golden-muse.png",
+          "description": "A warm fragrance with smooth vanilla and golden amber notes.",
+          "size": "100ml",
+          "rating": 4.8,
+          "stock": 10,
+          "quantity": 2
+        }
+      ],
+      "subtotal": 5497,
+      "discount": 1099.4,
+      "discountPercent": 20,
+      "totalPrice": 4397.6,
+      "paymentMethod": "Mock Online Payment",
+      "status": "Pending",
+      "date": "2026-12-14T18:01:42.781Z",
+      "paymentStatus": "Paid",
+      "id": "pYnHqNPxOCs"
+    }
+  ],
+  "addresses": [
+    {
+      "userId": "h80uHe69tvE",
+      "name": "swalih",
+      "phone": "9048204061",
+      "address": "mkaraparmapa (po) mankada road",
+      "city": "perinthalmanna",
+      "state": "malapuram",
+      "pincode": "666666",
+      "isDefault": true,
+      "id": "t2PsXrDyITE"
+    },
+    {
+      "name": "swalih",
+      "phone": "1234567890",
+      "address": "betterinue,jubily road",
+      "city": "perinthalmanna",
+      "state": "malapuram",
+      "pincode": "666666",
+      "userId": "h80uHe69tvE",
+      "isDefault": false,
+      "id": "fiPddqxHhBI"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
