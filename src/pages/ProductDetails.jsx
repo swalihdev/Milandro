@@ -22,7 +22,7 @@ const dispatch = useDispatch()
     setProduct(null)
     setError("")
 
-    axios.get(`http://localhost:3001/products/${id}`)
+    axios.get(`https://milandro-api.onrender.com/products/${id}`)
       .then((res) => setProduct(res.data))
       .catch(() => setError("Unable to load product"))
   }, [id])

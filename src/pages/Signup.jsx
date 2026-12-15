@@ -31,7 +31,7 @@ function Signup() {
 
   try {
     const res = await axios.get(
-      `http://localhost:3001/users?email=${encodeURIComponent(email.trim().toLowerCase())}`
+      `https://milandro-api.onrender.com/users?email=${encodeURIComponent(email.trim().toLowerCase())}`
     )
 
     if (res.data.length > 0) {
@@ -39,7 +39,7 @@ function Signup() {
       return
     }
 
-    await axios.post("http://localhost:3001/users", {
+    await axios.post("https://milandro-api.onrender.com/users", {
       name: name.trim(),
       email: email.trim().toLowerCase(),
       password: password

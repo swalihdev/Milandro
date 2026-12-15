@@ -117,7 +117,7 @@ const user = useSelector((state) => state.auth.user)
 
 useEffect(() => {
   if (user) {
-    axios.get(`http://localhost:3001/addresses?userId=${user.id}`)
+    axios.get(`https://milandro-api.onrender.com/addresses?userId=${user.id}`)
       .then((res) => {
         setAddresses(res.data)
 

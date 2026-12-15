@@ -11,7 +11,7 @@ function Orders() {
 
   useEffect(() => {
 
-    axios.get(`http://localhost:3001/orders?userId=${user.id}`)
+    axios.get(`https://milandro-api.onrender.com/orders?userId=${user.id}`)
       .then((res) => setOrders(res.data))
       .catch((error) => console.log(error))
 

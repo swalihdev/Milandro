@@ -23,7 +23,7 @@ async function handleLogin(e) {
   }
 
   try {
-    const res = await axios.get("http://localhost:3001/users", {
+    const res = await axios.get("https://milandro-api.onrender.com/users", {
       params: {
         email: email.trim().toLowerCase()
       }

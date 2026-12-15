@@ -4,7 +4,7 @@ import axios from "axios"
 export const fetchProducts = createAsyncThunk(
   "products/fetchProducts",
   async () => {
-    const res = await axios.get("http://localhost:3001/products")
+    const res = await axios.get("https://milandro-api.onrender.com/products")
     return res.data
   }
 )

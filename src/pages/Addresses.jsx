@@ -5,7 +5,7 @@ import { Link } from "react-router-dom"
 
 // Load only this user's addresses and keep one address as the default.
 async function fetchAddresses(userId, defaultId) {
-  const response = await axios.get(`http://localhost:3001/addresses?userId=${userId}`)
+  const response = await axios.get(`https://milandro-api.onrender.com/addresses?userId=${userId}`)
   const savedAddresses = response.data.filter(item => item.userId === userId)
 
   if (savedAddresses.length > 0) {
@@ -21,12 +21,12 @@ async function fetchAddresses(userId, defaultId) {
     for (let index = 0; index < savedAddresses.length; index++) {
       const item = savedAddresses[index]
       if (item.isDefault && item.id !== defaultAddress.id) {
-        await axios.patch(`http://localhost:3001/addresses/${item.id}`, { isDefault: false })
+        await axios.patch(`https://milandro-api.onrender.com/addresses/${item.id}`, { isDefault: false })
         item.isDefault = false
       }
     }
     if (!defaultAddress.isDefault) {
-      await axios.patch(`http://localhost:3001/addresses/${defaultAddress.id}`, { isDefault: true })
+      await axios.patch(`https://milandro-api.onrender.com/addresses/${defaultAddress.id}`, { isDefault: true })
       defaultAddress.isDefault = true
     }
   }
@@ -152,9 +152,9 @@ function Addresses() {
     setBusy(true)
     try {
       if (editId !== null) {
-        await axios.patch(`http://localhost:3001/addresses/${editId}`, details)
+        await axios.patch(`https://milandro-api.onrender.com/addresses/${editId}`, details)
       } else {
-        await axios.post("http://localhost:3001/addresses", {
+        await axios.post("https://milandro-api.onrender.com/addresses", {
           ...details,
           userId: user.id,
           isDefault: visibleAddresses.length === 0
@@ -211,7 +211,7 @@ function Addresses() {
 
     setBusy(true)
     try {
-      await axios.delete(`http://localhost:3001/addresses/${savedAddress.id}`)
+      await axios.delete(`https://milandro-api.onrender.com/addresses/${savedAddress.id}`)
       if (editId === savedAddress.id) {
         resetForm()
       }

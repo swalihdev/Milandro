@@ -54,7 +54,7 @@ function Payment() {
     // Check latest stock before payment and again before saving the order.
     for (const item of order.products) {
       const response = await axios.get(
-        `http://localhost:3001/products/${item.id}`
+        `https://milandro-api.onrender.com/products/${item.id}`
       )
 
       const product = response.data
@@ -140,7 +140,7 @@ function Payment() {
       }
 
       // Save order.
-      await axios.post("http://localhost:3001/orders", paymentOrder)
+      await axios.post("https://milandro-api.onrender.com/orders", paymentOrder)
       orderWasSaved = true
       setOrderSaved(true)
 
@@ -153,7 +153,7 @@ function Payment() {
       // Update stock.
       for (const item of updatedProducts) {
         await axios.patch(
-          `http://localhost:3001/products/${item.id}`,
+          `https://milandro-api.onrender.com/products/${item.id}`,
           {
             stock: item.stock
           }
