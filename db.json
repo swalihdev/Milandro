@@ -31,7 +31,7 @@
       "description": "A fresh fragrance with light citrus and ocean notes.",
       "size": "100ml",
       "rating": 4.3,
-      "stock": 2
+      "stock": 1
     },
     {
       "id": "4",
@@ -312,6 +312,38 @@
       "date": "2026-12-14T18:01:42.781Z",
       "paymentStatus": "Paid",
       "id": "pYnHqNPxOCs"
+    },
+    {
+      "userId": "h80uHe69tvE",
+      "name": "swalih",
+      "phone": "9048204061",
+      "address": "mkaraparmapa (po) mankada road",
+      "city": "perinthalmanna",
+      "state": "malapuram",
+      "pincode": "666666",
+      "products": [
+        {
+          "id": "3",
+          "name": "Ocean Mist",
+          "category": "Men",
+          "price": 999,
+          "image": "/images/products/ocean-mist.png",
+          "description": "A fresh fragrance with light citrus and ocean notes.",
+          "size": "100ml",
+          "rating": 4.3,
+          "stock": 2,
+          "quantity": 1
+        }
+      ],
+      "subtotal": 999,
+      "discount": 99.9,
+      "discountPercent": 10,
+      "totalPrice": 899.1,
+      "paymentMethod": "Cash on Delivery",
+      "status": "Pending",
+      "date": "2026-12-15T04:45:14.039Z",
+      "paymentStatus": "Pending",
+      "id": "Ezb3xn-Zkgs"
     }
   ],
   "addresses": [

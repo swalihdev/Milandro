@@ -24,50 +24,50 @@ function App() {
         <Routes>
           <Route
             path="/addresses"
-            element={
+         element={
               <ProtectedRoute>
                 <Addresses />
-              </ProtectedRoute>
+             </ProtectedRoute>
             }
           />
           <Route
-            path="/payment"
+         path="/payment"
             element={
               <ProtectedRoute>
                 <Payment />
-              </ProtectedRoute>
+           </ProtectedRoute>
             }
           />
           <Route
-            path="/checkout"
+         path="/checkout"
             element={
               <ProtectedRoute>
                 <Checkout />
-              </ProtectedRoute>
+          </ProtectedRoute>
             }
           />
           <Route
             path="/wishlist"
             element={
-              <ProtectedRoute>
+          <ProtectedRoute>
                 <Wishlist />
-              </ProtectedRoute>
+           </ProtectedRoute>
             }
           />
-          <Route
+       <Route
             path="/orders"
-            element={
+         element={
               <ProtectedRoute>
-                <Orders />
-              </ProtectedRoute>
+      =      <Orders />
+          </ProtectedRoute>
             }
           />
           <Route path="/product/:id" element={<ProductDetails />} />
           <Route path="/" element={<Home />} />
           <Route path="/login" element={<Login />} />
-          <Route path="/signup" element={<Signup />} />
-          <Route path="/cart" element={<Cart />} />
-          <Route path="/shop" element={<Shop />} />
+      <Route path="/signup" element={<Signup />} />
+       <Route path="/cart" element={<Cart />} />
+      <Route path="/shop" element={<Shop />} />
           <Route path="/about" element={<About />} />
           <Route path="/contact" element={<Contact />} />
         </Routes>
